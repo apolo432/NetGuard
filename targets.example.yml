@@ -1,0 +1,13 @@
+targets:
+  - name: github
+    host: github.com
+    port: 443
+    tls: true
+  - name: router-web
+    host: 192.168.88.1
+    port: 443
+    tls: true
+    verify: false
+  - name: vm1-ssh
+    host: 192.168.122.10
+    port: 22
